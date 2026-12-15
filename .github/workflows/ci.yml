@@ -24,7 +24,7 @@ jobs:
           submodules: recursive
 
       - name: Setup JDK
-        uses: actions/setup-java@v4
+        uses: actions/setup-java@v6
         with:
           distribution: ${{ env.DISTRIBUTION }}
           java-version-file: .java-version
